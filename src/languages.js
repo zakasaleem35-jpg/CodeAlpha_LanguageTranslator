@@ -1,0 +1,23 @@
+// MyMemory API uses standard ISO 639-1 language codes
+export const LANGUAGES = [
+  { code: "en", name: "English" },
+  { code: "ur", name: "Urdu" },
+  { code: "ar", name: "Arabic" },
+  { code: "fr", name: "French" },
+  { code: "de", name: "German" },
+  { code: "es", name: "Spanish" },
+  { code: "it", name: "Italian" },
+  { code: "pt", name: "Portuguese" },
+  { code: "ru", name: "Russian" },
+  { code: "zh", name: "Chinese" },
+  { code: "ja", name: "Japanese" },
+  { code: "ko", name: "Korean" },
+  { code: "hi", name: "Hindi" },
+  { code: "tr", name: "Turkish" },
+  { code: "nl", name: "Dutch" },
+  { code: "pl", name: "Polish" },
+  { code: "bn", name: "Bengali" },
+  { code: "fa", name: "Persian" },
+  { code: "sv", name: "Swedish" },
+  { code: "id", name: "Indonesian" },
+];
