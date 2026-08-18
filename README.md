@@ -2,7 +2,7 @@
 
 **CodeAlpha Artificial Intelligence Internship — Task 1**
 
-A web-based language translation tool built with React. Users enter text, select a source and target language, and receive an instant translation — with copy-to-clipboard and text-to-speech support.
+A web-based language translation tool built with React. Users enter text, select a source and target language, and receive an instant translation, with copy-to-clipboard and text-to-speech support.
 
 ---
 
